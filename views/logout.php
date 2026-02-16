@@ -5,7 +5,7 @@
 
     <div class='container mt-5'>
         <div class="p-4 bg-white rounded-4 shadow-lg border border-light"
-            style="overflow-x:auto; max-width:650px; height: 600px; margin:auto;">
+            style="overflow-x:auto; max-width:650px; height: 400px; margin:auto;">
             <div class="d-flex flex-column align-items-center text-center mb-3">
 
                 <h4 class="mb-3">Logging Out?</h4>
